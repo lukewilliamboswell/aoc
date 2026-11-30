@@ -1,5 +1,5 @@
 app [main!] {
-	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
 }
 
 import pf.OsStr
@@ -136,7 +136,7 @@ sign = |value|
 		0
 	}
 
-example_input = 
+example_input =
 	\\R 4
 	\\U 4
 	\\L 3
@@ -146,7 +146,7 @@ example_input =
 	\\L 5
 	\\R 2
 
-bigger_example_input = 
+bigger_example_input =
 	\\R 5
 	\\U 8
 	\\L 8

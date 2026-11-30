@@ -1,4 +1,4 @@
-app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst" }
+app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst" }
 
 import pf.OsStr
 import pf.Stdin
@@ -46,15 +46,15 @@ parse_lines = |lines, rounds|
 
 parse_round : Str -> Try(Round, [InvalidRound(Str)])
 parse_round = |line| {
-	if line == "A X" Ok({ opponent: Rock, guide: Loss })
-	else if line == "A Y" Ok({ opponent: Rock, guide: Draw })
-	else if line == "A Z" Ok({ opponent: Rock, guide: Win })
-	else if line == "B X" Ok({ opponent: Paper, guide: Loss })
-	else if line == "B Y" Ok({ opponent: Paper, guide: Draw })
-	else if line == "B Z" Ok({ opponent: Paper, guide: Win })
-	else if line == "C X" Ok({ opponent: Scissors, guide: Loss })
-	else if line == "C Y" Ok({ opponent: Scissors, guide: Draw })
-	else if line == "C Z" Ok({ opponent: Scissors, guide: Win })
+	if (line == "A X") Ok({ opponent: Rock, guide: Loss })
+	else if (line == "A Y") Ok({ opponent: Rock, guide: Draw })
+	else if (line == "A Z") Ok({ opponent: Rock, guide: Win })
+	else if (line == "B X") Ok({ opponent: Paper, guide: Loss })
+	else if (line == "B Y") Ok({ opponent: Paper, guide: Draw })
+	else if (line == "B Z") Ok({ opponent: Paper, guide: Win })
+	else if (line == "C X") Ok({ opponent: Scissors, guide: Loss })
+	else if (line == "C Y") Ok({ opponent: Scissors, guide: Draw })
+	else if (line == "C Z") Ok({ opponent: Scissors, guide: Win })
 	else Err(InvalidRound(line))
 }
 
@@ -91,10 +91,10 @@ determine_choice : Round -> Choice
 determine_choice = |{ opponent, guide }| {
 	rock = { opponent, choice: Rock }
 	paper = { opponent, choice: Paper }
-	if determine_outcome(rock) == guide rock else if determine_outcome(paper) == guide paper else { opponent, choice: Scissors }
+	if (determine_outcome(rock) == guide) rock else if (determine_outcome(paper) == guide) paper else { opponent, choice: Scissors }
 }
 
-example_input = 
+example_input =
 	\\A Y
 	\\B X
 	\\C Z

@@ -1,12 +1,12 @@
 app [main!] {
-	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst",
 	parser: "https://github.com/lukewilliamboswell/roc-parser/releases/download/1.0.2/FrnJ4RGDKpQyoDyESNoBwFNviY4ZGbMVLnUjW9tvSRjk.tar.zst",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
 }
 
 import pf.OsStr
 import pf.Stdin
 import pf.Stdout
-import parser.Parser exposing [Parser]
+import parser.Parser
 import parser.String
 
 Calibration : { target : U64, inputs : List(U64) }
@@ -99,7 +99,7 @@ expect String.parse_str(parse_calibration, "190: 10 19") == Ok({ target: 190, in
 ## Calibration parsing accepts longer input lists.
 expect String.parse_str(parse_calibration, "21037: 9 7 18 13") == Ok({ target: 21037, inputs: [9, 7, 18, 13] })
 
-example_input = 
+example_input =
 	\\190: 10 19
 	\\3267: 81 40 27
 	\\83: 17 5

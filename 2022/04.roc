@@ -1,12 +1,12 @@
 app [main!] {
-	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst",
 	parser: "https://github.com/lukewilliamboswell/roc-parser/releases/download/1.0.2/FrnJ4RGDKpQyoDyESNoBwFNviY4ZGbMVLnUjW9tvSRjk.tar.zst",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
 }
 
 import pf.OsStr
 import pf.Stdin
 import pf.Stdout
-import parser.Parser exposing [Parser]
+import parser.Parser
 import parser.String
 
 AssignmentPair : {
@@ -63,7 +63,7 @@ assignment_pair_to_str : AssignmentPair -> Str
 assignment_pair_to_str = |{ start_a, end_a, start_b, end_b }|
 	"${start_a.to_str()}-${end_a.to_str()},${start_b.to_str()}-${end_b.to_str()}"
 
-example = 
+example =
 	\\2-4,6-8
 	\\2-3,4-5
 	\\5-7,7-9

@@ -1,4 +1,4 @@
-app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst" }
+app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst" }
 
 import pf.OsStr
 import pf.Stdin
@@ -90,12 +90,12 @@ is_adjacent : PartNumber, Coord -> Bool
 is_adjacent = |number, coord|
 	number.row.abs_diff(coord.row) <= 1
 		and coord.col + 1 >= number.first_col
-			and coord.col <= number.last_col + 1
+		and coord.col <= number.last_col + 1
 
 ## A number is adjacent to symbols touching any digit, including diagonally.
 expect is_adjacent({ row: 2, first_col: 2, last_col: 3, value: 35 }, { row: 1, col: 3 })
 
-example_input = 
+example_input =
 	\\467..114..
 	\\...*......
 	\\..35..633.

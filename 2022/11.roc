@@ -1,5 +1,5 @@
 app [main!] {
-	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
 }
 
 import pf.OsStr
@@ -30,7 +30,7 @@ part1 : Str -> Try(Str, _)
 part1 = |input| {
 	monkeys = parse_monkeys(input.trim().split_on("\n\n"), [])?
 	final = run_rounds(monkeys, 20)?
-	counts = final.map(|monkey| monkey.inspections).sort_with(U64.compare).rev()
+	counts = final.map(|monkey| monkey.inspections).sort_reversed()
 	match counts {
 		[first, second, ..] => Ok((first * second).to_str())
 		_ => Err(NeedAtLeastTwoMonkeys)
@@ -149,7 +149,7 @@ apply_operation = |operation, old|
 		Square => old * old
 	}
 
-example_input = 
+example_input =
 	\\Monkey 0:
 	\\  Starting items: 79, 98
 	\\  Operation: new = old * 19

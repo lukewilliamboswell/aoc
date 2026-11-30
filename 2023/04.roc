@@ -1,12 +1,12 @@
 app [main!] {
-	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst",
 	parser: "https://github.com/lukewilliamboswell/roc-parser/releases/download/1.0.2/FrnJ4RGDKpQyoDyESNoBwFNviY4ZGbMVLnUjW9tvSRjk.tar.zst",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
 }
 
 import pf.OsStr
 import pf.Stdin
 import pf.Stdout
-import parser.Parser exposing [Parser]
+import parser.Parser
 import parser.String
 
 Card : { id : U64, winning : List(U64), picks : List(U64) }
@@ -111,7 +111,7 @@ get_count = |counts, index| match counts.get(index) {
 	}
 }
 
-example_input = 
+example_input =
 	\\Card 1: 41 48 83 86 17 | 83 86  6 31 17  9 48 53
 	\\Card 2: 13 32 20 16 61 | 61 30 68 82 17 32 24 19
 	\\Card 3:  1 21 53 59 44 | 69 82 63 72 16 21 14  1

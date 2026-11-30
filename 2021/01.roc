@@ -1,6 +1,6 @@
 app [main!] {
-	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst",
 	parser: "https://github.com/lukewilliamboswell/roc-parser/releases/download/1.0.2/FrnJ4RGDKpQyoDyESNoBwFNviY4ZGbMVLnUjW9tvSRjk.tar.zst",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
 }
 
 import pf.OsStr
@@ -42,7 +42,7 @@ count_depth_increases = |depths|
 		[first, .. as rest] => rest.fold(
 			{ last: first, count: 0 },
 			|state, depth| {
-				count = if depth > state.last state.count + 1 else state.count
+				count = if (depth > state.last) state.count + 1 else state.count
 				{ last: depth, count }
 			},
 		).count

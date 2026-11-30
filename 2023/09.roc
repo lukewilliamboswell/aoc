@@ -1,12 +1,12 @@
 app [main!] {
-	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst",
 	parser: "https://github.com/lukewilliamboswell/roc-parser/releases/download/1.0.2/FrnJ4RGDKpQyoDyESNoBwFNviY4ZGbMVLnUjW9tvSRjk.tar.zst",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
 }
 
 import pf.OsStr
 import pf.Stdin
 import pf.Stdout
-import parser.Parser exposing [Parser]
+import parser.Parser
 import parser.String
 
 History : List(I64)
@@ -103,7 +103,7 @@ differences_help = |remaining, previous, result| match remaining {
 ## Differences subtract each value from its successor.
 expect differences([1, 3, 6, 10, 15, 21]) == [2, 3, 4, 5, 6]
 
-example_input = 
+example_input =
 	\\0 3 6 9 12 15
 	\\1 3 6 10 15 21
 	\\10 13 16 21 30 45

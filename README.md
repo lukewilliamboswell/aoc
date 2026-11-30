@@ -4,7 +4,7 @@ Advent of Code solutions grouped by year and day.
 
 ## Requirements
 
-- A current Roc compiler on `PATH`.
+- Roc 0.1.0 on `PATH`.
 - Internet access the first time Roc downloads the pinned `basic-cli` platform release.
 
 Solutions read puzzle input from standard input:
@@ -25,4 +25,4 @@ Set `ROC` to test with a different compiler binary:
 ROC=/path/to/roc ./ci/all_tests.sh
 ```
 
-GitHub Actions runs the same checks against the latest nightly Roc compiler.
+GitHub Actions runs the same checks with Roc 0.1.0.

@@ -1,12 +1,12 @@
 app [main!] {
-	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst",
 	parser: "https://github.com/lukewilliamboswell/roc-parser/releases/download/1.0.2/FrnJ4RGDKpQyoDyESNoBwFNviY4ZGbMVLnUjW9tvSRjk.tar.zst",
+	pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst",
 }
 
 import pf.OsStr
 import pf.Stdin
 import pf.Stdout
-import parser.Parser exposing [Parser]
+import parser.Parser
 import parser.String
 
 main! : List(OsStr) => Try({}, _)
@@ -45,7 +45,7 @@ part2 = |input| {
 ## Part 2 calculates the sample similarity score.
 expect part2(example_input) == Ok("The similarity score is 31.")
 
-example_input = 
+example_input =
 	\\3   4
 	\\4   3
 	\\2   5
@@ -64,8 +64,8 @@ expect String.parse_str(parse_location_ids, "3   4") == Ok({ first: 3, second: 4
 
 split_and_sort : List({ first : U64, second : U64 }) -> { first : List(U64), second : List(U64) }
 split_and_sort = |numbers| {
-	first = numbers.map(|item| item.first).sort_with(U64.compare)
-	second = numbers.map(|item| item.second).sort_with(U64.compare)
+	first = numbers.map(|item| item.first).sort()
+	second = numbers.map(|item| item.second).sort()
 	{ first, second }
 }
 

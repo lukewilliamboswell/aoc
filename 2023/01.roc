@@ -1,4 +1,4 @@
-app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst" }
+app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst" }
 
 import pf.OsStr
 import pf.Stdin
@@ -71,13 +71,13 @@ take_digits = |rest, digits| match rest {
 	[_, .. as tail] => take_digits(tail, digits)
 }
 
-example_input_part1 = 
+example_input_part1 =
 	\\1abc2
 	\\pqr3stu8vwx
 	\\a1b2c3d4e5f
 	\\treb7uchet
 
-example_input_part2 = 
+example_input_part2 =
 	\\two1nine
 	\\eightwothree
 	\\abcone2threexyz

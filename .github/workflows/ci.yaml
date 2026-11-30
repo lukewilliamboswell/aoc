@@ -10,17 +10,17 @@ permissions:
 
 jobs:
   test:
-    name: Nightly Roc
+    name: Roc 0.1.0
     runs-on: ubuntu-latest
 
     steps:
       - name: Check out solutions
         uses: actions/checkout@v4
 
-      - name: Install latest nightly Roc
-        uses: roc-lang/setup-roc@cbe782d6f165b89c87d99f50a59ac4f5f73b4427
+      - name: Install Roc 0.1.0
+        uses: roc-lang/setup-roc@19c9da4f0158ca74c4ac27d8999c17b5c2739cbf
         with:
-          version: nightly-new-compiler
+          version: '0.1.0'
 
       - name: Show Roc version
         run: roc version

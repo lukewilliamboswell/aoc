@@ -1,4 +1,4 @@
-app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst" }
+app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst" }
 
 import pf.OsStr
 import pf.Stdin
@@ -175,7 +175,7 @@ expect {
 	actual == expected
 }
 
-example_map_1 = 
+example_map_1 =
 	\\...0...
 	\\...1...
 	\\...2...
@@ -184,7 +184,7 @@ example_map_1 =
 	\\8.....8
 	\\9.....9
 
-example_map_2 = 
+example_map_2 =
 	\\..90..9
 	\\...1.98
 	\\...2..7
@@ -193,7 +193,7 @@ example_map_2 =
 	\\876....
 	\\987....
 
-example_map_3 = 
+example_map_3 =
 	\\10..9..
 	\\2...8..
 	\\3...7..
@@ -202,7 +202,7 @@ example_map_3 =
 	\\...9..2
 	\\.....01
 
-example_map_4 = 
+example_map_4 =
 	\\89010123
 	\\78121874
 	\\87430965
@@ -212,7 +212,7 @@ example_map_4 =
 	\\01329801
 	\\10456732
 
-example_map_5 = 
+example_map_5 =
 	\\.....0.
 	\\..4321.
 	\\..5..2.

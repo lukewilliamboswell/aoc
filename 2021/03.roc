@@ -1,4 +1,4 @@
-app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst" }
+app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst" }
 
 import pf.OsStr
 import pf.Stdin
@@ -33,7 +33,7 @@ part2 = |input| part1(input)
 
 binary_to_decimal : Str -> U64
 binary_to_decimal = |binary|
-	binary.to_utf8().fold(0, |total, byte| total * 2 + if byte == '1' 1 else 0)
+	binary.to_utf8().fold(0, |total, byte| total * 2 + if (byte == '1') 1 else 0)
 
 parse_input : Str -> List(List(U8))
 parse_input = |contents|
@@ -72,14 +72,14 @@ compare_bit_counts = |counts, policy| {
 	digits = counts.map(
 		|{ zeros, ones }|
 			match policy {
-				Gamma => if ones > zeros "1" else "0"
-				Epsilon => if ones > zeros "0" else "1"
+				Gamma => if (ones > zeros) "1" else "0"
+				Epsilon => if (ones > zeros) "0" else "1"
 			},
 	)
 	"0b${Str.join_with(digits, "")}"
 }
 
-example = 
+example =
 	\\00100
 	\\11110
 	\\10110

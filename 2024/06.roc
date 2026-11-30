@@ -1,4 +1,4 @@
-app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.21.0-rc4/FvCh4vdqm3nBY6DWEfZ8RuGCVfjuMY43HA8KSNk9qVDn.tar.zst" }
+app [main!] { pf: platform "https://github.com/roc-lang/basic-cli/releases/download/0.28.1/7brgwR8YUqfeGrkdfF1V4GPPN7DnP7ftqub9KcrTEZtr.tar.zst" }
 
 import pf.OsStr
 import pf.Stdin
@@ -159,18 +159,18 @@ expect {
 		{ c: 0, r: 8 },
 		{ c: 6, r: 9 },
 	])
-	actual = 
+	actual =
 		\\guard matches: ${Str.inspect(guard == { facing: Up, pos: { r: 6, c: 4 } })}
 		\\obstructions match: ${Str.inspect(obstructions == expected_obstructions)}
 		\\bounds match: ${Str.inspect(max_r == 9 and max_c == 9)}
-	expected = 
+	expected =
 		\\guard matches: True
 		\\obstructions match: True
 		\\bounds match: True
 	actual == expected
 }
 
-example_input = 
+example_input =
 	\\....#.....
 	\\.........#
 	\\..........
