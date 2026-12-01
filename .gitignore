@@ -19,3 +19,5 @@
 input/
 
 .DS_Store
+
+**/inputs/
